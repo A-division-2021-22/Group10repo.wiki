@@ -3,4 +3,4 @@
 |-----------------|--------|----------|---------|-------------|---------|---------|
 |1.|JAY SANCHETI|COMPUTER SCIENCE|![]( https://github.com/A-division-2021-22/Group10repo/blob/main/IMG_20220313_133122.jpg?raw=true)|sanchetijay02@gmail.com|KOLKATA|CODING, DANCING, PHOTOGRAPHY,  LISTENING MUSIC|
 
-<img src="
+<img src="IMG_20220313_133122.jpg width=50 height=50>
